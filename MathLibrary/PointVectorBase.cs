@@ -32,7 +32,7 @@ namespace MathLibrary
 
             return Math.Sqrt(dx * dx + dy * dy + dz * dz);
         }
-        // nicht verstanden
+        // noch einmal wie funktioniert genau im Hintergrund
         protected PointVectorBase CalculateSum(params Vector[] addends)
         {
             PointVectorBase sum = new PointVectorBase(X, Y, Z);
@@ -54,6 +54,16 @@ namespace MathLibrary
         public Vector AsVector()
         {
             return new Vector(X, Y, Z);
+        }
+
+        /// <summary>
+        /// Gibt die Koordinaten als Zeichenfolge zurück.
+        /// </summary>
+        /// <returns>Die Koordinaten als Text.</returns>
+
+        public override string ToString()
+        {
+            return $"({X}, {Y}, {Z})";
         }
 
 
